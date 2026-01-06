@@ -8,7 +8,7 @@ export const INITIAL_ARTWORKS: Artwork[] = [
     dimensions: '120 x 180 cm',
     date: '2024',
     medium: 'Hydraulic Ink on Canvas',
-    imageUrl: 'art/art1.png',
+    imageUrl: 'Art/art5.png',
     layoutClass: 'md:col-span-7 h-[60vh] md:h-[80vh]'
   },
   {
